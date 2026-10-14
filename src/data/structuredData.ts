@@ -43,9 +43,7 @@ export const localBusinessSchema = {
     reviewCount: '17',
   },
   sameAs: [
-    // Placeholder links for Google Business Profile, Facebook, etc.
-    'https://www.google.com/maps?cid=YOUR_GBP_CID_HERE',
-    'https://www.facebook.com/YOUR_FACEBOOK_PAGE'
+    'https://www.google.com/maps?cid=2087528106923182834',
   ],
   areaServed: ['Valley, AL', 'Lanett, AL', 'West Point, GA', 'La Fayette, AL', 'Chambers County, AL'],
   url: business.domain,

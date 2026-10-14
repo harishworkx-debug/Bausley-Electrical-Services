@@ -15,7 +15,7 @@ export const business = {
   primaryLocation: 'Valley, Alabama',
   mapsEmbedUrl:
     'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3356.1868190497717!2d-85.13492148872002!3d32.73422967357172!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x888cbb975fb1442f%3A0x1cf863c0c7cccaf2!2sBausley%20Electrical%20Services!5e0!3m2!1sen!2sin!4v1791357147855!5m2!1sen!2sin',
-  mapsLink: 'https://maps.app.goo.gl/REPLACE_WITH_PROVIDED_MAP_LINK',
+  mapsLink: 'https://www.google.com/maps?cid=2087528106923182834',
 } as const;
 
 export const images = {
