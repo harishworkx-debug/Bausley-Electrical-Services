@@ -90,7 +90,6 @@ export default function HomePage() {
             alt="Professional electrician working on an electrical panel"
             className="h-full w-full object-cover opacity-30"
             loading="eager"
-            fetchPriority="high"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-950/90 to-navy-900/40" />
         </div>
@@ -452,12 +451,12 @@ export default function HomePage() {
               Based in Valley, we provide electrical services to homeowners throughout the surrounding area in Alabama and nearby Georgia.
             </p>
           </div>
-          <div className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {serviceAreas.filter(Boolean).slice(0, 4).map((area) => (
+          <div className="mt-12 grid gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+            {serviceAreas.filter(Boolean).map((area) => (
               <Link
                 key={area.slug}
                 to={`/${area.slug}`}
-                className="card card-hover flex items-center justify-between p-4 group"
+                className="card card-hover flex items-center justify-between p-3.5 group"
               >
                 <div>
                   <p className="font-display text-sm font-bold text-navy-900 group-hover:text-electric-600">

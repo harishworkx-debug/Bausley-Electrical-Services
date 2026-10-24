@@ -25,7 +25,6 @@ export default function PageHero({ title, description, breadcrumbs, image, showC
             alt=""
             className="h-full w-full object-cover opacity-20"
             loading="eager"
-            fetchPriority="high"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-900/90 to-navy-900/60" />
         </div>

@@ -67,26 +67,26 @@ export default function Footer() {
             <h3 className="font-display text-sm font-bold uppercase tracking-wider text-white">
               Service Areas
             </h3>
-            <ul className="mt-4 space-y-2.5">
-              {serviceAreas.slice(0, 4).map((area) => (
+            <ul className="mt-4 grid grid-cols-2 gap-x-3 gap-y-2">
+              {serviceAreas.map((area) => (
                 <li key={area.slug}>
                   <Link
                     to={`/${area.slug}`}
-                    className="text-sm text-navy-300 transition-colors hover:text-electric-300"
+                    className="text-xs text-navy-300 transition-colors hover:text-electric-300"
                   >
                     {area.city}, {area.stateAbbr}
                   </Link>
                 </li>
               ))}
-              <li>
-                <Link
-                  to="/service-areas"
-                  className="text-sm font-semibold text-electric-300 transition-colors hover:text-electric-200"
-                >
-                  View All Areas →
-                </Link>
-              </li>
             </ul>
+            <div className="mt-3">
+              <Link
+                to="/service-areas"
+                className="text-xs font-semibold text-electric-300 transition-colors hover:text-electric-200"
+              >
+                View All Areas →
+              </Link>
+            </div>
           </div>
 
           {/* Contact column */}

@@ -60,7 +60,7 @@ export default function ServiceAreaDetailPage() {
     area.faqs && area.faqs.length > 0 ? faqSchema(area.faqs) : {},
   ];
 
-  const otherAreas = serviceAreas.filter((a) => a.slug !== area.slug).slice(0, 6);
+  const otherAreas = serviceAreas.filter((a) => a.slug !== area.slug);
 
   return (
     <>

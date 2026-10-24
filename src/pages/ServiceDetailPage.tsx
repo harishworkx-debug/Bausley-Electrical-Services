@@ -190,7 +190,7 @@ export default function ServiceDetailPage() {
                   We provide {service.shortName} across these communities:
                 </p>
                 <ul className="mt-4 flex flex-wrap gap-2">
-                  {serviceAreas.slice(0, 4).map((area) => (
+                  {serviceAreas.filter(Boolean).map((area) => (
                     <li key={area.slug}>
                       <Link
                         to={`/${area.slug}`}
@@ -217,14 +217,14 @@ export default function ServiceDetailPage() {
           <p className="mx-auto mt-4 max-w-3xl text-charcoal-600">
             At Bausley Electrical Services, we are proud to offer our comprehensive {service.title.toLowerCase()} to homeowners and businesses throughout the region. Click on any of the locations below to learn more about our specific localized services in your city.
           </p>
-          <div className="mt-8 flex flex-wrap justify-center gap-4">
-            {serviceAreas.slice(0, 4).map((area) => (
+          <div className="mt-8 flex flex-wrap justify-center gap-3">
+            {serviceAreas.filter(Boolean).map((area) => (
               <Link
                 key={`footer-${area.slug}`}
                 to={`/${area.slug}`}
-                className="group flex items-center gap-2 rounded-full border border-navy-100 bg-navy-50 px-5 py-2.5 text-sm font-semibold text-navy-800 transition-colors hover:border-electric-500 hover:bg-electric-50"
+                className="group flex items-center gap-2 rounded-full border border-navy-100 bg-navy-50 px-4 py-2 text-xs font-semibold text-navy-800 transition-colors hover:border-electric-500 hover:bg-electric-50"
               >
-                <MapPin className="h-4 w-4 text-electric-500 transition-transform group-hover:scale-110" />
+                <MapPin className="h-3.5 w-3.5 text-electric-500 transition-transform group-hover:scale-110" />
                 {service.shortName} in {area.city}
               </Link>
             ))}
