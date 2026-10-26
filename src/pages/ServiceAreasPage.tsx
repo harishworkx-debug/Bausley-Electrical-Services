@@ -62,10 +62,10 @@ export default function ServiceAreasPage() {
                   </div>
                 </div>
                 <div className="flex flex-1 flex-col p-5">
-                  <p className="text-sm font-semibold text-navy-900">Primary Service:</p>
-                  <p className="mt-1 text-sm text-charcoal-600">{area.primaryService.title}</p>
+                  <p className="text-sm font-semibold text-navy-900">Coverage & Services:</p>
+                  <p className="mt-1 text-sm text-charcoal-600">Residential & Commercial Electrical Repairs, Panels, Wiring & Installations</p>
                   <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-electric-600 transition-colors group-hover:text-electric-500">
-                    View {area.city} Page
+                    View {area.city} Electrician Page
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                   </span>
                 </div>

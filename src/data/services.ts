@@ -153,63 +153,69 @@ export const services: ServiceData[] = [
   {
     slug: 'electrical-panel-repair-upgrades-valley-al',
     title: 'Electrical Panel Repair & Upgrades',
-    h1: 'Electrical Panel Repair & Upgrades in Valley, Alabama',
+    h1: 'Electrical Panel Repair and Upgrades in Valley, AL',
     shortName: 'Panel Repair & Upgrades',
     description:
-      'Panel upgrades, repairs, and replacements in Valley, AL. Increase your electrical capacity and improve safety with a modern electrical panel.',
-    metaTitle: 'Electrical Panel Upgrade & Repair Valley, AL | Bausley Electrical',
+      'Electrical panel repair, replacement, and capacity upgrades in Valley, AL. Professional load assessments, permit coordination, and breaker upgrades.',
+    metaTitle: 'Electrical Panel Repair & Upgrades in Valley, AL | Bausley Electrical Services',
     metaDescription:
-      'Electrical panel repair and panel upgrades in Valley, Alabama. Increase capacity, improve safety, and replace outdated panels. Call 334-848-0075.',
+      'Professional electrical panel repair and upgrades in Valley, AL. We evaluate loads, resolve tripping breakers, and upgrade panels safely. Call 334-848-0075.',
     heroImage: images.electricianPanel,
     contentImage: images.panelWiring,
     icon: 'LayoutGrid',
     shortDescription:
-      'Panel repair, replacement, and capacity upgrades to safely meet your home\'s electrical demands.',
+      'Your electrical panel distributes power throughout your property. We provide panel repairs, component replacements, and capacity upgrades.',
     overview:
-      'Your electrical panel is the heart of your home\'s electrical system. If your panel is outdated, damaged, or too small for your household\'s power needs, it can lead to tripping breakers, flickering lights, and serious safety risks. Bausley Electrical Services repairs and upgrades electrical panels throughout Valley, Alabama, ensuring your home has the capacity and protection it needs.',
+      'Your electrical panel distributes power throughout your property and helps protect circuits from electrical faults. If breakers trip repeatedly, your panel shows signs of damage, or you are adding equipment that may increase electrical demand, an assessment by a qualified electrician can help determine the right next step. Bausley Electrical Services provides electrical panel repair and upgrade services in Valley, Alabama, subject to project and service availability.',
     whatWeDo: [
-      'Panel inspection and safety assessment',
-      'Panel repair — damaged bus bars, loose lugs, failed breakers',
-      'Panel upgrade from lower amperage to 200A or higher',
-      'Full panel replacement for outdated or unsafe panels',
-      'Sub-panel installation for additions and workshops',
-      'Transfer switch installation for generators',
+      'Evaluating electrical loads and circuit distribution requirements',
+      'Selecting code-compliant, compatible panels and circuit breakers',
+      'Panel component repair — replacing damaged bus bars and failed main breakers',
+      'Full electrical panel upgrades to 200-amp capacity for modern equipment',
+      'Coordinating required utility disconnections with Alabama Power or local utility',
+      'Handling permitting and arranging required municipal electrical inspections'
     ],
     warningSigns: [
-      'Breakers trip frequently, especially when using multiple appliances',
-      'The panel is warm to the touch or shows signs of corrosion',
-      'You still have an older fuse box instead of a breaker panel',
-      'Your panel is too small for your current electrical needs',
-      'Burning smell or visible scorching around the panel',
+      'Breakers that trip repeatedly on normal household loads',
+      'Buzzing, unusual heat, or visible damage around the panel',
+      'Corrosion, rust, or deterioration of panel components',
+      'A need for additional circuits for new appliances, EV chargers, or HVAC',
+      'An older fuse box, Federal Pacific, or Zinsco panel requiring a safety assessment',
+      'EMERGENCY WARNING: If you notice smoke, sparking, or burning smell, stay away and call immediately'
     ],
     benefits: [
-      'Increased electrical capacity for modern appliances',
-      'Improved safety with modern breakers and proper grounding',
-      'Elimination of nuisance tripping from overloaded circuits',
-      'Compliance with current electrical codes',
+      'Adequate service capacity to support modern high-demand appliances',
+      'Enhanced electrical safety with modern dual-function AFCI/GFCI protection',
+      'Professional diagnosis of whether repair or full replacement is appropriate',
+      'Fully permitted, code-compliant workmanship and utility coordination'
     ],
     faqs: [
       {
-        question: 'How do I know if I need a panel upgrade?',
+        question: 'Do frequently tripping breakers mean I need a new panel?',
         answer:
-          'Common signs include frequent breaker trips, flickering lights, a warm panel, or a panel rated below 200 amps for a modern household. We can inspect your panel and recommend whether an upgrade is needed.',
+          'Not necessarily. Repeated trips can have several causes, including an overloaded circuit, a short circuit, or a localized fault. An electrician should diagnose the underlying problem before recommending repairs or replacement.'
       },
       {
-        question: 'How long does a panel upgrade take?',
+        question: 'Can I upgrade my panel to support additional appliances?',
         answer:
-          'A standard panel upgrade is typically completed in a single day, though the exact timeline depends on the complexity of the installation and any additional wiring work required.',
+          'Possibly. The appropriate solution depends on your existing service capacity, the calculated electrical load, the equipment being added, and local National Electrical Code requirements.'
       },
       {
-        question: 'Can you replace a fuse box with a breaker panel?',
+        question: 'How much does an electrical panel upgrade cost?',
         answer:
-          'Yes. We replace outdated fuse boxes with modern breaker panels, bringing your electrical system up to current safety standards and code requirements.',
+          'The price depends on the panel size, service capacity, site conditions, required wiring work, municipal permits, and utility coordination. We provide upfront, project-specific estimates based on your specific property.'
       },
+      {
+        question: 'Can you repair my panel in Valley, AL?',
+        answer:
+          'Contact Bausley Electrical Services at 334-848-0075 to confirm appointment availability and discuss the symptoms or panel work you need in Valley, AL and surrounding communities.'
+      }
     ],
-    ctaLabel: 'Explore Panel Upgrades',
+    ctaLabel: 'Discuss Panel Project',
     relatedServices: [
       { slug: 'circuit-breaker-services-valley-al', label: 'View Circuit Breaker Services' },
-      { slug: 'electrical-grounding-safety-valley-al', label: 'See Grounding & Safety Improvements' },
-      { slug: 'electrical-installation-valley-al', label: 'Explore Electrical Installation' },
+      { slug: 'service-upgrade-electrician-valley-al', label: 'See Electrical Service Upgrades' },
+      { slug: 'electrical-repair-troubleshooting-valley-al', label: 'Explore Troubleshooting' },
     ],
   },
   {
@@ -650,44 +656,58 @@ export const services: ServiceData[] = [
     title: 'Emergency Electrician',
     h1: 'Emergency Electrician in Valley, AL',
     shortName: 'Emergency Electrician',
-    description: '24/7 emergency electrical repair in Valley, AL. We respond quickly to power loss, sparking outlets, and burning smells to keep your family safe.',
-    metaTitle: 'Emergency Electrician Valley, AL | 24/7 Electrical Repair',
-    metaDescription: 'Fast, reliable emergency electrician in Valley, AL. Sparking outlets, power loss, and urgent electrical hazards repaired quickly and safely. Call now.',
+    description: 'Urgent electrical repair and hazard intervention in Valley, AL. Prompt diagnosis for sudden power loss, burning odors, sparking outlets, and panel failures.',
+    metaTitle: 'Emergency Electrician in Valley, AL | Bausley Electrical Services',
+    metaDescription: 'Urgent electrical repair in Valley, AL for severe electrical hazards. Sparking outlets, power loss, and safety concerns. Call 334-848-0075 for service availability.',
     heroImage: images.multimeterTools,
     contentImage: images.circuitBoard,
     icon: 'AlertTriangle',
-    shortDescription: 'Fast response for power loss, sparking wires, and urgent electrical hazards.',
-    overview: 'Electrical emergencies do not wait for business hours. When you have sparking wires, a sudden power loss, or smell burning plastic, you need an emergency electrician in Valley, AL immediately. Bausley Electrical Services provides rapid, safe emergency electrical repair to protect your home from fire hazards and restore your power safely.',
+    shortDescription: 'Prompt diagnosis and make-safe repairs for urgent electrical hazards and sudden power loss.',
+    overview: 'Electrical emergencies involve severe safety hazards or complete disruptions that cannot wait for routine scheduling. If you observe active sparking, smell burning plastic or fishy odors near an outlet, or experience sudden unexplained power loss, you need urgent professional assistance. Bausley Electrical Services provides priority emergency electrical diagnosis and repair for Valley, AL homeowners, subject to technician availability.',
     whatWeDo: [
-      'Rapid response emergency electrical repair',
-      'Safe isolation and repair of sparking outlets or wires',
-      'Immediate troubleshooting for sudden partial or full power loss',
-      'Emergency panel and breaker diagnostics',
-      'Storm damage electrical assessment and make-safe repairs',
-      'After-hours urgent electrical safety interventions'
+      'Immediate triage and make-safe advice over the phone',
+      'Rapid diagnostic assessment for active sparking outlets, switches, and wiring',
+      'Troubleshooting sudden partial or complete property power loss',
+      'Emergency main breaker and panel diagnostics after overload or trip failure',
+      'Property-side storm damage repair to service masts and meter bases',
+      'Prioritized urgent appointments during business hours and available after-hours windows'
     ],
     warningSigns: [
-      'You smell burning plastic or ozone near electrical devices',
-      'Outlets or switches are sparking or smoking',
-      'You lost power and your breakers will not reset',
-      'You have water leaking near your electrical panel',
-      'A downed tree has damaged your property-side electrical service'
+      'EMERGENCY: Visible smoke, sparking, or burning plastic odors near wiring or outlets',
+      'EMERGENCY: Breaker panel buzzing loudly, humming, or hot to the touch',
+      'EMERGENCY: Sudden total power loss while neighboring homes have full power',
+      'EMERGENCY: Water leaking directly into or onto an electrical breaker panel',
+      'EMERGENCY: Tree branch or storm damage tearing the service mast away from your house'
     ],
     benefits: [
-      'Immediate prevention of electrical fires',
-      'Fast restoration of power to keep your home running',
-      'Peace of mind knowing a licensed professional handled the hazard',
-      'Clear explanation of what went wrong and how to prevent it'
+      'Immediate guidance on how to safely isolate circuits while help is en route',
+      'Safe isolation of hazardous circuits to prevent residential electrical fires',
+      'Honest assessment of what can be made safe immediately vs scheduled follow-up',
+      'Licensed professional repairs compliant with the National Electrical Code'
     ],
     faqs: [
-      { question: 'What counts as an electrical emergency?', answer: 'Sparking, smoking, burning smells, hot panels, and sudden unexplained power loss are all emergencies that require immediate professional attention.' },
-      { question: 'Should I touch a sparking outlet?', answer: 'No. Never touch a sparking outlet or the appliance plugged into it. Go to your main panel and turn off the breaker for that circuit immediately.' },
-      { question: 'Do you handle emergency storm damage?', answer: 'Yes, we can perform make-safe repairs for property-side storm damage, preparing your home for utility reconnection.' }
+      {
+        question: 'What should I do while waiting for an emergency electrician?',
+        answer: 'First, protect your family: if you see sparks or smell smoke, locate your main breaker panel and shut off the main breaker ONLY if it is safe and dry to reach. If you see open flames or smoke is spreading, evacuate immediately and call 911. Never touch a wet panel, sparking outlet, or damaged wire.'
+      },
+      {
+        question: 'Which situations require emergency service vs a routine appointment?',
+        answer: 'True emergencies involve immediate safety risks: active sparking, burning electrical smells, sizzling noises, hot electrical panels, or total power loss in extreme weather. Routine matters—such as installing a new light, adding an outlet, or fixing a dead plug that does not spark—can be scheduled during standard weekday hours.'
+      },
+      {
+        question: 'Do you offer 24/7 emergency response in Valley, AL?',
+        answer: 'We prioritize urgent safety calls for our Valley and Chambers County neighbors and provide after-hours response windows subject to technician availability. We do not make false promises of instant arrival; we communicate realistic arrival times immediately so you know what to expect.'
+      },
+      {
+        question: 'What if storm damage pulled the power line from my home?',
+        answer: 'If the overhead mast or meter base attached to your house was damaged, the utility company (such as Alabama Power) cannot safely reconnect power until a licensed electrician makes the property-side repairs. Call us to repair the mast and coordinate with the utility.'
+      }
     ],
-    ctaLabel: 'Call For Emergency Service',
+    ctaLabel: 'Call For Urgent Assistance',
     relatedServices: [
       { slug: 'electrical-repair-troubleshooting-valley-al', label: 'View Repair Services' },
-      { slug: 'electrical-power-restoration-diagnostics-valley-al', label: 'See Power Restoration' }
+      { slug: 'electrical-power-restoration-diagnostics-valley-al', label: 'See Power Restoration' },
+      { slug: 'circuit-breaker-services-valley-al', label: 'Explore Circuit Breakers' },
     ]
   },
   {

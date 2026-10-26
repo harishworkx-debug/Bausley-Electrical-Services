@@ -102,11 +102,11 @@ export default function HomePage() {
               Serving Valley, Alabama & Surrounding Areas
             </div>
             <h1 className="animate-fade-in-up mt-6 text-balance font-display text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
-              Trusted Electrician in{' '}
-              <span className="text-electric-400">Valley, AL</span>
+              Reliable Electrical Services in{' '}
+              <span className="text-electric-400">Valley, Alabama</span>
             </h1>
             <p className="animate-fade-in-up mt-6 max-w-2xl text-balance text-lg text-navy-200 sm:text-xl">
-              Looking for a reliable <strong>electrician near Valley AL</strong>? From expert electrical repair and <strong>panel upgrades</strong> to comprehensive <strong>residential electrician</strong> services, Bausley Electrical Services delivers dependable workmanship for your home.
+              When you need help with an electrical problem, a new installation, or an upgrade to your home's electrical system, choosing the right electrician matters. Bausley Electrical Services provides licensed electrical services for customers in Valley, AL, and surrounding communities.
             </p>
             <div className="animate-fade-in-up mt-8 flex flex-col gap-4 sm:flex-row">
               <a href={`tel:${business.phoneRaw}`} className="btn btn-primary text-base animate-pulse-glow">
@@ -155,21 +155,38 @@ export default function HomePage() {
                 About Bausley Electrical Services
               </div>
               <h2 className="mt-6 text-balance font-display text-3xl font-bold text-navy-900 sm:text-4xl">
-                Your Local Electrical Contractor in Valley, AL
+                Local Electrical Services in Valley, Alabama
               </h2>
               <p className="mt-4 text-lg text-charcoal-600">
-                Finding a trustworthy <strong>electrician in Valley AL</strong> shouldn't be a hassle. Bausley Electrical Services provides expert electrical installation, fast electrical repairs, and safety upgrades to homeowners throughout Valley and the surrounding communities. We focus on doing the job right — with careful workmanship, clear communication, and dependable service.
+                From electrical troubleshooting and wiring to lighting installations, circuit breaker repairs, and electrical panel upgrades, our goal is to help customers understand their options and arrange the right service for their needs.
               </p>
               <p className="mt-4 text-charcoal-600">
-                Whether you need an <strong>emergency electrician</strong> to diagnose an urgent issue, a skilled professional for a <strong>panel upgrade</strong>, or a dedicated <strong>residential electrician</strong> for a remodeling project, we approach every job with a strict commitment to safety and quality.
+                If you are experiencing flickering lights, frequently tripping breakers, an outlet that has stopped working, or another electrical concern, professional diagnosis can help identify the underlying issue. Electrical work should be completed by appropriately qualified professionals and in accordance with applicable requirements.
               </p>
+              
+              <div className="mt-6 rounded-xl border border-navy-100 bg-navy-50 p-5">
+                <p className="font-display text-sm font-bold text-navy-900">Electrical Services We Provide:</p>
+                <ul className="mt-3 grid gap-2 sm:grid-cols-2 text-sm text-charcoal-700">
+                  <li className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-electric-500" /> Electrical repair & troubleshooting</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-electric-500" /> Electrical wiring & rewiring</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-electric-500" /> Electrical panel repair & upgrades</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-electric-500" /> Circuit breaker services</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-electric-500" /> Indoor & outdoor lighting</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-electric-500" /> Outlet & switch installation</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-electric-500" /> Ceiling fan installation</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-electric-500" /> Electrical inspections & safety</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-electric-500" /> Generator & EV charger setups</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-electric-500" /> Residential & commercial electrical</li>
+                </ul>
+              </div>
+
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link to="/about" className="btn btn-secondary">
                   Learn About Us
                   <ArrowRight className="h-4 w-4" />
                 </Link>
                 <Link to="/contact" className="btn btn-outline">
-                  Get in Touch
+                  Request Electrical Service
                 </Link>
               </div>
             </div>

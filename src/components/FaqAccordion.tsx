@@ -32,14 +32,15 @@ export default function FaqAccordion({ faqs }: FaqAccordionProps) {
               }`}
             />
           </button>
-          {openIndex === i && (
-            <div
-              id={`faq-content-${i}`}
-              className="animate-fade-in px-5 pb-5 text-sm leading-relaxed text-charcoal-600"
-            >
-              {faq.answer}
-            </div>
-          )}
+          <div
+            id={`faq-content-${i}`}
+            aria-hidden={openIndex !== i}
+            className={`${
+              openIndex === i ? 'block animate-fade-in' : 'hidden'
+            } px-5 pb-5 text-sm leading-relaxed text-charcoal-600`}
+          >
+            {faq.answer}
+          </div>
         </div>
       ))}
     </div>

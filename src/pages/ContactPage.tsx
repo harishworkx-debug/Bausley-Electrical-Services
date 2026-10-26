@@ -254,7 +254,7 @@ export default function ContactPage() {
                         value={formData.phone}
                         onChange={(e) => handleChange('phone', e.target.value)}
                         className={`input-field mt-1.5 ${errors.phone ? 'border-error-500 focus:border-error-500 focus:ring-error-100' : ''}`}
-                        placeholder="334-555-0100"
+                        placeholder="(334) 000-0000"
                         aria-invalid={!!errors.phone}
                       />
                       {errors.phone && <p className="mt-1 text-sm text-error-600">{errors.phone}</p>}

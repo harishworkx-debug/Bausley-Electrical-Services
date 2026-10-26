@@ -193,15 +193,25 @@ export default function Header() {
             {business.phone}
           </a>
 
-          {/* Mobile menu button */}
-          <button
-            className="rounded-lg p-2 text-navy-900 lg:hidden"
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            aria-label="Toggle navigation menu"
-            aria-expanded={mobileMenuOpen}
-          >
-            {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-          </button>
+          {/* Mobile phone CTA & menu button */}
+          <div className="flex items-center gap-2 lg:hidden">
+            <a
+              href={`tel:${business.phoneRaw}`}
+              className="inline-flex items-center gap-1.5 rounded-lg bg-electric-500 px-3 py-2 text-xs font-bold text-navy-950 shadow-sm transition hover:bg-electric-400"
+            >
+              <Phone className="h-3.5 w-3.5" />
+              <span>{business.phone}</span>
+            </a>
+
+            <button
+              className="rounded-lg p-2 text-navy-900"
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              aria-label="Toggle navigation menu"
+              aria-expanded={mobileMenuOpen}
+            >
+              {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+            </button>
+          </div>
         </nav>
       </div>
 

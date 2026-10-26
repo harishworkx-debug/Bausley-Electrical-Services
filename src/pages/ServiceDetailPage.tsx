@@ -43,6 +43,27 @@ export default function ServiceDetailPage() {
     faqSchema(service.faqs),
   ];
 
+  // Contextually match relevant customer reviews to the service category
+  const relevantTestimonials = (() => {
+    const s = service.slug;
+    if (s.includes('outlet') || s.includes('switch')) {
+      return [testimonials[0], testimonials[5], testimonials[7]];
+    }
+    if (s.includes('emergency') || s.includes('restoration') || s.includes('troubleshooting')) {
+      return [testimonials[1], testimonials[3], testimonials[6]];
+    }
+    if (s.includes('panel') || s.includes('breaker') || s.includes('upgrade')) {
+      return [testimonials[3], testimonials[6], testimonials[1]];
+    }
+    if (s.includes('lighting') || s.includes('fan') || s.includes('security')) {
+      return [testimonials[7], testimonials[0], testimonials[4]];
+    }
+    if (s.includes('grounding') || s.includes('inspection') || s.includes('wiring')) {
+      return [testimonials[6], testimonials[3], testimonials[2]];
+    }
+    return [testimonials[1], testimonials[0], testimonials[4]];
+  })();
+
   return (
     <>
       <Seo
@@ -154,14 +175,14 @@ export default function ServiceDetailPage() {
               <div className="card p-6">
                 <h3 className="font-display text-lg font-bold text-navy-900">Get in Touch</h3>
                 <p className="mt-2 text-sm text-charcoal-600">
-                  Call now to discuss your electrical needs.
+                  Call our licensed electricians to discuss your {service.shortName.toLowerCase()} project or arrange an appointment.
                 </p>
                 <a href={`tel:${business.phoneRaw}`} className="btn btn-primary mt-4 w-full">
                   <Phone className="h-4 w-4" />
                   {business.phone}
                 </a>
                 <Link to="/contact" className="btn btn-outline mt-3 w-full">
-                  Contact Form
+                  Request an Estimate
                 </Link>
               </div>
 
@@ -244,20 +265,23 @@ export default function ServiceDetailPage() {
             </p>
           </div>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {testimonials.slice(0, 3).map((testimonial, i) => (
+            {relevantTestimonials.map((testimonial, i) => (
               <div key={i} className="flex flex-col justify-between rounded-2xl border border-navy-100 bg-navy-50/50 p-6 shadow-sm">
                 <div>
                   <div className="flex items-center gap-1">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="h-4 w-4 fill-warning-400 text-warning-400" />
+                    {[...Array(5)].map((_, idx) => (
+                      <Star key={idx} className="h-4 w-4 fill-warning-400 text-warning-400" />
                     ))}
                   </div>
                   <p className="mt-4 text-sm text-charcoal-700 italic">
                     "{testimonial.content}"
                   </p>
                 </div>
-                <div className="mt-6 border-t border-navy-100 pt-4">
+                <div className="mt-6 border-t border-navy-100 pt-4 flex items-center justify-between">
                   <p className="font-display text-sm font-bold text-navy-900">{testimonial.author}</p>
+                  {testimonial.services && (
+                    <span className="text-xs text-electric-600 font-medium">{testimonial.services.split(',')[0]}</span>
+                  )}
                 </div>
               </div>
             ))}

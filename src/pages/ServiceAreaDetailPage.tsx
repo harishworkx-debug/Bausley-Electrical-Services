@@ -36,7 +36,7 @@ export default function ServiceAreaDetailPage() {
     {
       '@context': 'https://schema.org',
       '@type': 'Service',
-      name: `${area.primaryService.title} in ${area.city}, ${area.stateAbbr}`,
+      name: `Licensed Electrician in ${area.city}, ${area.stateAbbr}`,
       description: area.metaDescription,
       provider: {
         '@type': 'Electrician',
@@ -127,23 +127,28 @@ export default function ServiceAreaDetailPage() {
                 </ul>
               )}
 
-              {/* Primary service focus */}
+              {/* Full Service Capabilities */}
               <div className="mt-8 rounded-xl border border-electric-200 bg-electric-50 p-6">
                 <h3 className="font-display text-lg font-bold text-navy-900">
-                  Our {area.primaryService.title} in {area.city}
+                  Comprehensive Electrical Services in {area.city}
                 </h3>
-                <p className="mt-2 text-charcoal-600">
+                <p className="mt-2 leading-relaxed text-charcoal-700">
                   {area.serviceFocus}
                 </p>
-                {primaryService && (
-                  <Link
-                    to={`/${primaryService.slug}`}
-                    className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-electric-700 hover:text-electric-600"
-                  >
-                    Learn About {primaryService.shortName}
-                    <ArrowRight className="h-4 w-4" />
-                  </Link>
-                )}
+                <div className="mt-4 flex flex-wrap gap-2">
+                  <span className="rounded-md bg-white px-2.5 py-1 text-xs font-semibold text-navy-800 shadow-sm">
+                    Panel Upgrades
+                  </span>
+                  <span className="rounded-md bg-white px-2.5 py-1 text-xs font-semibold text-navy-800 shadow-sm">
+                    Troubleshooting & Repairs
+                  </span>
+                  <span className="rounded-md bg-white px-2.5 py-1 text-xs font-semibold text-navy-800 shadow-sm">
+                    House Rewiring
+                  </span>
+                  <span className="rounded-md bg-white px-2.5 py-1 text-xs font-semibold text-navy-800 shadow-sm">
+                    Lighting & EV Chargers
+                  </span>
+                </div>
               </div>
               
               {/* Common problems */}
@@ -180,15 +185,14 @@ export default function ServiceAreaDetailPage() {
 
               {/* What we offer in this area */}
               <h3 className="mt-10 font-display text-xl font-bold text-navy-900">
-                Other Electrical Services Available in {area.city}
+                Electrical Services Available in {area.city}
               </h3>
               <p className="mt-2 text-charcoal-600">
-                While our primary focus in {area.city} is {area.primaryService.title.toLowerCase()}, we also provide these additional electrical services to local homeowners:
+                We provide a comprehensive range of licensed electrical solutions to homeowners and properties across {area.city}:
               </p>
               <div className="mt-4 grid gap-3 sm:grid-cols-2">
                 {services
                   .filter(Boolean)
-                  .filter((s) => s.slug !== area.primaryService.slug)
                   .map((service) => (
                     <Link
                       key={service.slug}
