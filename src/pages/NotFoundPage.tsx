@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
-import { Home, ArrowLeft, Zap } from 'lucide-react';
+import { Home, Phone, Zap } from 'lucide-react';
 import Seo from '@/components/Seo';
+import { business } from '@/data/business';
 
 export default function NotFoundPage() {
   return (
@@ -26,10 +27,10 @@ export default function NotFoundPage() {
               <Home className="h-4 w-4" />
               Back to Home
             </Link>
-            <Link to="/services" className="btn btn-outline border-navy-600 text-white hover:border-electric-400 hover:bg-electric-400 hover:text-navy-900">
-              View Services
-              <ArrowLeft className="h-4 w-4" />
-            </Link>
+            <a href={`tel:${business.phoneRaw}`} className="btn btn-outline border-navy-600 text-white hover:border-electric-400 hover:bg-electric-400 hover:text-navy-900">
+              <Phone className="h-4 w-4" />
+              Call {business.phone}
+            </a>
           </div>
         </div>
       </section>

@@ -80,6 +80,13 @@ export default function AboutPage() {
                     <span className="text-sm font-medium text-navy-800">Bonded for Customer Protection</span>
                   </li>
                 </ul>
+                <div className="mt-5 border-t border-navy-200/60 pt-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+                  <p className="text-xs text-charcoal-600">Have questions for our team?</p>
+                  <a href={`tel:${business.phoneRaw}`} className="btn btn-primary text-xs w-full sm:w-auto">
+                    <Phone className="h-3.5 w-3.5" />
+                    Call {business.phone}
+                  </a>
+                </div>
               </div>
             </div>
             <div className="grid gap-4">
