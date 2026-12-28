@@ -489,9 +489,9 @@ export const services: ServiceData[] = [
     shortName: 'Ceiling Fan Installation',
     description:
       'Ceiling fan installation and replacement in Valley, AL. Safe mounting, proper wiring, and support box installation for indoor and outdoor fans.',
-    metaTitle: 'Ceiling Fan Installation Valley, AL | Bausley Electrical Services',
+    metaTitle: 'Ceiling Fan Installation in Valley, AL | Bausley Electrical Services',
     metaDescription:
-      'Ceiling fan installation and replacement in Valley, Alabama. Indoor, outdoor, and heavy-duty fans with proper wiring and support. Call 334-848-0075.',
+      'Safe ceiling fan installation & replacement in Valley, AL and nearby East Alabama. Proper fan-rated support boxes, wiring & balancing. Call 334-848-0075.',
     heroImage: images.ceilingFanRoom,
     contentImage: images.ceilingFan,
     icon: 'Fan',
