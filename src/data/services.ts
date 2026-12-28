@@ -91,13 +91,13 @@ export const services: ServiceData[] = [
   {
     slug: 'electrical-repair-troubleshooting-valley-al',
     title: 'Electrical Repair & Troubleshooting',
-    h1: 'Electrical Repair & Troubleshooting in Valley, Alabama',
+    h1: 'Reliable Electrical Repair & Troubleshooting in Valley, AL',
     shortName: 'Repair & Troubleshooting',
     description:
-      'Fast, accurate electrical repair and troubleshooting for homes in Valley, AL. We diagnose and fix outlet issues, switch problems, faulty wiring, and more.',
-    metaTitle: 'Electrical Repair & Troubleshooting Valley, AL | Bausley Electrical',
+      'Fast, accurate electrical repair and troubleshooting for homes in Valley, AL. We diagnose electrical problems, troubleshoot power loss, and restore reliable electrical service.',
+    metaTitle: 'Electrical Repair & Troubleshooting in Valley, AL | Bausley Electrical',
     metaDescription:
-      'Reliable electrical repair and troubleshooting in Valley, Alabama. Flickering lights, dead outlets, switch problems, and wiring faults diagnosed and fixed. Call 334-848-0075.',
+      'Need electrical repair in Valley, AL? Bausley Electrical Services helps diagnose electrical problems, troubleshoot power issues and restore reliable electrical service. Call 334-848-0075.',
     heroImage: images.electricianRepair,
     contentImage: images.multimeterRepair,
     icon: 'Wrench',
@@ -128,26 +128,42 @@ export const services: ServiceData[] = [
     ],
     faqs: [
       {
-        question: 'How do I know if an outlet needs repair or replacement?',
+        question: 'Why do some outlets stop working?',
         answer:
-          'If an outlet is not working, feels warm to the touch, shows discoloration, or is loose, it should be inspected right away. We can diagnose whether the issue is the outlet itself, the wiring behind it, or a problem elsewhere on the circuit.',
+          'A dead outlet is often caused by a tripped GFCI outlet upstream, a tripped circuit breaker, a loose wire connection behind the receptacle, or a worn-out outlet. We trace the circuit to find the exact cause and perform a safe, lasting repair.',
       },
       {
-        question: 'Why do my lights flicker when I turn on an appliance?',
+        question: 'What should I do if my circuit breaker keeps tripping?',
         answer:
-          'Flickering can indicate a loose connection, an overloaded circuit, or a problem with the wiring. It is important to have it diagnosed, as some causes are minor while others can be a fire hazard.',
+          'If a breaker trips repeatedly, avoid continually resetting it. Unplug high-draw appliances on that circuit and have an electrician inspect it. Repeated trips usually point to an overloaded circuit, a short circuit, a ground fault, or a failing breaker.',
       },
       {
-        question: 'Can you find the cause of a breaker that keeps tripping?',
+        question: 'Can an electrician diagnose partial power loss?',
         answer:
-          'Yes. We systematically troubleshoot the circuit to identify whether the trip is caused by an overload, a short circuit, a ground fault, or a faulty breaker — and then repair the underlying issue.',
+          'Yes. Partial power loss—where some rooms or outlets lose power while others work—can be caused by a tripped breaker, a loose neutral or hot connection, or a failing main lug. We systematically test the panel and affected circuits to restore full power.',
+      },
+      {
+        question: 'When should an electrical panel be inspected?',
+        answer:
+          'Your electrical panel should be inspected if you notice frequent breaker trips, flickering lights when appliances start, a warm or buzzing panel cover, or if your home still has an older or undersized panel.',
+      },
+      {
+        question: "How do I know if my home's wiring needs repair?",
+        answer:
+          'Warning signs include outlets or switches that feel warm, flickering or dimming lights, burning odors, buzzing sounds, or discoloration around receptacles. Any of these symptoms warrants prompt electrical troubleshooting.',
+      },
+      {
+        question: 'Does Bausley Electrical Services serve Lanett and nearby communities?',
+        answer:
+          'Yes. From our base in Valley, Alabama, we serve homeowners and businesses across Lanett, West Point (GA), LaFayette, Opelika, Auburn, and surrounding Chambers County and Lee County communities.',
       },
     ],
     ctaLabel: 'Schedule a Repair Visit',
     relatedServices: [
-      { slug: 'circuit-breaker-services-valley-al', label: 'Explore Circuit Breaker Services' },
-      { slug: 'electrical-power-restoration-diagnostics-valley-al', label: 'View Power Restoration & Diagnostics' },
-      { slug: 'outlet-switch-installation-valley-al', label: 'See Outlet & Switch Installation' },
+      { slug: 'electrical-panel-repair-upgrades-valley-al', label: 'Electrical Panel Repair & Upgrades' },
+      { slug: 'circuit-breaker-services-valley-al', label: 'Circuit Breaker Services' },
+      { slug: 'wiring-rewiring-valley-al', label: 'Wiring & Rewiring' },
+      { slug: 'electrical-inspection-valley-al', label: 'Electrical Inspections' },
     ],
   },
   {
